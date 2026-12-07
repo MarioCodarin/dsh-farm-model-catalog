@@ -1,0 +1,124 @@
+- id: agent-default-model
+  config:
+    provider: refuseless
+    model: kimi-k3.1-pro-abliterated
+    reasoningEffort: high
+- id: llm-pi-ai
+  config:
+    providers:
+      refuseless:
+        displayName: Refuseless
+        apiKeyEnv: REFUSELESS_API_KEY
+        api: openai-completions
+        baseURL: https://api.refuseless.com/v1
+        retryPolicy:
+          mode: normal
+          maxRetries: 5
+        models:
+        - id: glm-5.3-abliterated
+          name: GLM 5.3 Abliterated
+          contextWindow: 1048576
+          maxTokens: 131072
+          input:
+          - text
+          reasoningEfforts:
+            low: low
+            high: high
+            max: max
+        - id: glm-5.3-flash-abliterated
+          name: GLM 5.3 Flash Abliterated
+          contextWindow: 1048576
+          maxTokens: 131072
+          input:
+          - text
+          - image
+          reasoningEfforts:
+            low: low
+            high: high
+            max: max
+        - id: deepseek-v4.1-flash-abliterated
+          name: DeepSeek V4.1 Flash 1017 Abliterated
+          contextWindow: 1048576
+          maxTokens: 131072
+          input:
+          - text
+          - image
+          reasoningEfforts:
+            low: low
+            high: high
+            max: max
+        - id: deepseek-v4.1-flash-abliterated-fast
+          name: DeepSeek V4.1 Flash 1017 Fast Abliterated
+          contextWindow: 1048576
+          maxTokens: 131072
+          input:
+          - text
+          - image
+          reasoningEfforts:
+            low: low
+            high: high
+            max: max
+        - id: kimi-k3.1-pro-abliterated
+          name: Kimi K3.1 Pro Abliterated
+          contextWindow: 1048576
+          maxTokens: 131072
+          input:
+          - text
+          - image
+          reasoningEfforts:
+            low: low
+            high: high
+            max: max
+        - id: qwen4-35b-abliterated
+          name: Qwen4 35B Abliterated
+          contextWindow: 1048576
+          maxTokens: 131072
+          input:
+          - text
+          - image
+          reasoningEfforts:
+            low: low
+            high: high
+            xhigh: xhigh
+        - id: deepseek-v4.1-flash-fast
+          name: DeepSeek V4.1 Flash 1017
+          contextWindow: 1048576
+          maxTokens: 262144
+          input:
+          - text
+          - image
+          reasoningEfforts:
+            low: low
+            high: high
+            max: max
+        - id: minimax-m3.1-flash
+          name: Minimax M3.1 Flash
+          contextWindow: 1048576
+          maxTokens: 512000
+          input:
+          - text
+          - image
+          reasoningEfforts:
+            low: low
+            high: high
+            max: max
+        - id: kimi-k3.1-pro
+          name: Kimi K3.1 Pro
+          contextWindow: 1048576
+          maxTokens: 131072
+          input:
+          - text
+          - image
+          reasoningEfforts:
+            low: low
+            high: high
+            max: max
+        - id: ergo-1.0
+          name: Ergo 1.0
+          contextWindow: 1048576
+          maxTokens: 131072
+          input:
+          - text
+          reasoningEfforts: false
+        defaultContextWindow: 1048576
+        defaultMaxTokens: 131072

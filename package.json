@@ -1,0 +1,37 @@
+{
+  "name": "dsh-farm-model-catalog",
+  "version": "0.1.0",
+  "description": "Refuseless provider, model catalog and default route for DeepSeek Harness",
+  "type": "module",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MarioCodarin/dsh-farm-model-catalog.git"
+  },
+  "files": [
+    "patches",
+    "README.md",
+    "LICENSE",
+    "scripts"
+  ],
+  "scripts": {
+    "test": "node scripts/verify.mjs"
+  },
+  "devDependencies": {
+    "yaml": "^2.8.0"
+  },
+  "engines": {
+    "dsh": ">=0.2.0 <0.3.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": [
+        "patches/model-catalog.yml"
+      ]
+    }
+  },
+  "farmPlugin": {
+    "kind": "config",
+    "generated": true
+  }
+}
