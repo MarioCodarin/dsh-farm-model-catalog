@@ -16,7 +16,7 @@
           maxRetries: 5
         models:
         - id: glm-5.3-abliterated
-          name: GLM 5.3 Abliterated
+          name: $1/$2 per 1M · GLM 5.3 Abliterated
           contextWindow: 1048576
           maxTokens: 131072
           input:
@@ -26,7 +26,7 @@
             high: high
             max: max
         - id: glm-5.3-flash-abliterated
-          name: GLM 5.3 Flash Abliterated
+          name: $0.12/$0.5 per 1M · GLM 5.3 Flash Abliterated
           contextWindow: 1048576
           maxTokens: 131072
           input:
@@ -37,7 +37,7 @@
             high: high
             max: max
         - id: deepseek-v4.1-flash-abliterated
-          name: DeepSeek V4.1 Flash 1017 Abliterated
+          name: $0.12/$0.45 per 1M · DeepSeek V4.1 Flash 1017 Abliterated
           contextWindow: 1048576
           maxTokens: 131072
           input:
@@ -48,7 +48,7 @@
             high: high
             max: max
         - id: deepseek-v4.1-flash-abliterated-fast
-          name: DeepSeek V4.1 Flash 1017 Fast Abliterated
+          name: $0.12/$0.45 per 1M · DeepSeek V4.1 Flash 1017 Fast Abliterated
           contextWindow: 1048576
           maxTokens: 131072
           input:
@@ -59,7 +59,7 @@
             high: high
             max: max
         - id: kimi-k3.1-pro-abliterated
-          name: Kimi K3.1 Pro Abliterated
+          name: $1.25/$2.5 per 1M · Kimi K3.1 Pro Abliterated
           contextWindow: 1048576
           maxTokens: 131072
           input:
@@ -70,7 +70,7 @@
             high: high
             max: max
         - id: qwen4-35b-abliterated
-          name: Qwen4 35B Abliterated
+          name: $0.05/$0.16 per 1M · Qwen4 35B Abliterated
           contextWindow: 1048576
           maxTokens: 131072
           input:
@@ -81,7 +81,7 @@
             high: high
             xhigh: xhigh
         - id: deepseek-v4.1-flash-fast
-          name: DeepSeek V4.1 Flash 1017
+          name: $0.01/$0.08 per 1M · DeepSeek V4.1 Flash 1017
           contextWindow: 1048576
           maxTokens: 262144
           input:
@@ -92,7 +92,7 @@
             high: high
             max: max
         - id: minimax-m3.1-flash
-          name: Minimax M3.1 Flash
+          name: $0.02/$0.08 per 1M · Minimax M3.1 Flash
           contextWindow: 1048576
           maxTokens: 512000
           input:
@@ -103,7 +103,7 @@
             high: high
             max: max
         - id: kimi-k3.1-pro
-          name: Kimi K3.1 Pro
+          name: $0.35/$2.5 per 1M · Kimi K3.1 Pro
           contextWindow: 1048576
           maxTokens: 131072
           input:
@@ -114,7 +114,7 @@
             high: high
             max: max
         - id: ergo-1.0
-          name: Ergo 1.0
+          name: $0.8/$1.5 per 1M · Ergo 1.0
           contextWindow: 1048576
           maxTokens: 131072
           input:
