@@ -1,6 +1,6 @@
 # dsh-farm-model-catalog
 
-Refuseless provider, model catalog and default route for DeepSeek Harness.
+Refuseless primary provider, NeuralWatt fallback provider and default route.
 
 This configuration-only bundle owns one harness concern and can be added or removed without editing another plugin.
 

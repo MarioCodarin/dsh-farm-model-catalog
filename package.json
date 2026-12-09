@@ -1,7 +1,7 @@
 {
   "name": "dsh-farm-model-catalog",
   "version": "0.1.0",
-  "description": "Refuseless provider, model catalog and default route for DeepSeek Harness",
+  "description": "Refuseless primary provider, NeuralWatt fallback provider and default route",
   "type": "module",
   "private": true,
   "repository": {

@@ -1,7 +1,7 @@
 - id: agent-default-model
   config:
     provider: refuseless
-    model: kimi-k3.1-pro-abliterated
+    model: deepseek-v4.1-flash-fast
     reasoningEffort: high
 - id: llm-pi-ai
   config:
@@ -120,5 +120,28 @@
           input:
           - text
           reasoningEfforts: false
+        defaultContextWindow: 1048576
+        defaultMaxTokens: 131072
+      neuralwatt:
+        displayName: NeuralWatt (fallback)
+        apiKeyEnv: NEURALWATT_API_KEY
+        api: openai-completions
+        baseURL: https://api.neuralwatt.com/v1
+        retryPolicy:
+          mode: normal
+          maxRetries: 3
+        models:
+        - id: deepseek-v4.1-flash
+          name: $0.086/$0.34 per 1M · DeepSeek V4.1 Flash (NeuralWatt)
+          contextWindow: 1048560
+          maxTokens: 393216
+          input:
+          - text
+          - image
+          reasoningEfforts:
+            low: low
+            high: high
+            xhigh: xhigh
+            max: max
         defaultContextWindow: 1048576
         defaultMaxTokens: 131072
