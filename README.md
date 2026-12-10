@@ -1,6 +1,6 @@
 # dsh-farm-model-catalog
 
-Refuseless primary provider, NeuralWatt fallback provider and default route.
+NeuralWatt primary provider, Refuseless fallback provider and default route.
 
 This configuration-only bundle owns one harness concern and can be added or removed without editing another plugin.
 
