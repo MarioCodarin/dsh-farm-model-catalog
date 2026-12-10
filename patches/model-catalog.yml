@@ -1,13 +1,35 @@
 - id: agent-default-model
   config:
-    provider: neuralwatt
-    model: deepseek-v4.1-flash
+    provider: orcarouter
+    model: deepseek/deepseek-v4.1-flash-1017
     reasoningEffort: high
 - id: llm-pi-ai
   config:
     providers:
+      orcarouter:
+        displayName: OrcaRouter (ZDR primary)
+        apiKeyEnv: ORCAROUTER_API_KEY
+        api: openai-completions
+        baseURL: https://api.orcarouter.ai/v1
+        retryPolicy:
+          mode: normal
+          maxRetries: 3
+        models:
+        - id: deepseek/deepseek-v4.1-flash-1017
+          name: $0.075/$0.3 per 1M · DeepSeek V4.1 Flash 1017 (OrcaRouter ZDR)
+          contextWindow: 1048576
+          maxTokens: 262144
+          input:
+          - text
+          - image
+          reasoningEfforts:
+            low: low
+            high: high
+            max: max
+        defaultContextWindow: 1048576
+        defaultMaxTokens: 131072
       refuseless:
-        displayName: Refuseless
+        displayName: Refuseless (fallback 2)
         apiKeyEnv: REFUSELESS_API_KEY
         api: openai-completions
         baseURL: https://api.refuseless.com/v1
@@ -123,7 +145,7 @@
         defaultContextWindow: 1048576
         defaultMaxTokens: 131072
       neuralwatt:
-        displayName: NeuralWatt (fallback)
+        displayName: NeuralWatt (fallback 1)
         apiKeyEnv: NEURALWATT_API_KEY
         api: openai-completions
         baseURL: https://api.neuralwatt.com/v1
