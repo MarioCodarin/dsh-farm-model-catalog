@@ -133,8 +133,8 @@
         models:
         - id: deepseek-v4.1-flash
           name: $0.086/$0.34 per 1M · DeepSeek V4.1 Flash (NeuralWatt)
-          contextWindow: 1048560
-          maxTokens: 393216
+          contextWindow: 1048576
+          maxTokens: 262144
           input:
           - text
           - image
