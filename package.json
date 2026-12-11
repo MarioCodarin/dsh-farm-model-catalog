@@ -1,7 +1,7 @@
 {
   "name": "dsh-farm-model-catalog",
   "version": "0.1.0",
-  "description": "OrcaRouter primary, NeuralWatt and Refuseless fallback providers and default route",
+  "description": "OrcaRouter sole-provider catalog (stock primary and ZDR OrcaCyber routes) and default route",
   "type": "module",
   "private": true,
   "repository": {

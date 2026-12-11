@@ -1,6 +1,6 @@
 # dsh-farm-model-catalog
 
-OrcaRouter primary, NeuralWatt and Refuseless fallback providers and default route.
+OrcaRouter sole-provider catalog (stock primary and ZDR OrcaCyber routes) and default route.
 
 This configuration-only bundle owns one harness concern and can be added or removed without editing another plugin.
 
