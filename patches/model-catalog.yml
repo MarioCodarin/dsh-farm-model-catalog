@@ -101,5 +101,997 @@
             low: low
             high: high
             max: max
+        - id: amazon/ergo-1.0
+          name: $1/$3 per 1M · Amazon Ergo 1.0
+          contextWindow: 1048576
+          maxTokens: 131072
+          input:
+          - text
+        - id: anthropic/claude-fable-5
+          name: '$10/$50 per 1M · Anthropic: Claude Fable 5'
+          contextWindow: 1000000
+          maxTokens: 128000
+          input:
+          - text
+          - image
+        - id: anthropic/claude-fable-5.1
+          name: '$10/$50 per 1M · Anthropic: Claude Fable 5.1'
+          contextWindow: 1000000
+          maxTokens: 128000
+          input:
+          - text
+          - image
+        - id: anthropic/claude-fable-5.2
+          name: '$8/$40 per 1M · Anthropic: Claude Fable 5.2'
+          contextWindow: 1000000
+          maxTokens: 128000
+          input:
+          - text
+          - image
+        - id: anthropic/claude-haiku-4.5
+          name: '$1/$5 per 1M · Anthropic: Claude Haiku 4.5'
+          contextWindow: 200000
+          maxTokens: 64000
+          input:
+          - text
+          - image
+        - id: anthropic/claude-opus-4.5
+          name: '$5/$25 per 1M · Anthropic: Claude Opus 4.5'
+          contextWindow: 200000
+          maxTokens: 64000
+          input:
+          - image
+          - text
+        - id: anthropic/claude-opus-4.6
+          name: '$5/$25 per 1M · Anthropic: Claude Opus 4.6'
+          contextWindow: 1000000
+          maxTokens: 128000
+          input:
+          - text
+          - image
+        - id: anthropic/claude-opus-4.7
+          name: '$5/$25 per 1M · Anthropic: Claude Opus 4.7'
+          contextWindow: 1000000
+          maxTokens: 128000
+          input:
+          - text
+          - image
+        - id: anthropic/claude-opus-4.8
+          name: '$5/$25 per 1M · Anthropic: Claude Opus 4.8'
+          contextWindow: 1000000
+          maxTokens: 128000
+          input:
+          - text
+          - image
+        - id: anthropic/claude-opus-5
+          name: '$5/$25 per 1M · Anthropic: Claude Opus 5'
+          contextWindow: 1000000
+          maxTokens: 128000
+          input:
+          - text
+          - image
+        - id: anthropic/claude-opus-5.5
+          name: '$4/$20 per 1M · Anthropic: Claude Opus 5.5'
+          contextWindow: 1000000
+          maxTokens: 128000
+          input:
+          - text
+          - image
+        - id: anthropic/claude-sonnet-4.6
+          name: '$3/$15 per 1M · Anthropic: Claude Sonnet 4.6'
+          contextWindow: 1000000
+          maxTokens: 64000
+          input:
+          - text
+          - image
+        - id: anthropic/claude-sonnet-5
+          name: '$2/$10 per 1M · Anthropic: Claude Sonnet 5'
+          contextWindow: 1000000
+          maxTokens: 128000
+          input:
+          - text
+          - image
+        - id: anthropic/claude-sonnet-5.5
+          name: '$2/$10 per 1M · Anthropic: Claude Sonnet 5.5'
+          contextWindow: 1000000
+          maxTokens: 128000
+          input:
+          - text
+          - image
+        - id: deepseek/deepseek-chat
+          name: '$0.22/$0.66 per 1M · DeepSeek: DeepSeek V3'
+          contextWindow: 1048576
+          maxTokens: 384000
+          input:
+          - text
+        - id: deepseek/deepseek-v4-flash-0731
+          name: '$0.22/$0.66 per 1M · DeepSeek: DeepSeek V4 Flash 0731'
+          contextWindow: 1048576
+          maxTokens: 384000
+          input:
+          - text
+        - id: deepseek/deepseek-v4-flash-vision-exp
+          name: '$0.22/$0.66 per 1M · DeepSeek: DeepSeek V4 Flash Vision (Exp)'
+          contextWindow: 1048576
+          maxTokens: 384000
+          input:
+          - text
+          - image
+        - id: deepseek/deepseek-v4-pro-0813
+          name: '$0.66/$1.98 per 1M · DeepSeek: DeepSeek V4 Pro 0813'
+          contextWindow: 1048576
+          maxTokens: 384000
+          input:
+          - text
+        - id: deepseek/deepseek-v4.1-flash
+          name: '$0.15/$0.6 per 1M · DeepSeek: DeepSeek V4.1 Flash'
+          contextWindow: 1048576
+          maxTokens: 384000
+          input:
+          - text
+          - image
+        - id: google/gemini-2.5-flash
+          name: '$0.3/$2.5 per 1M · Google: Gemini 2.5 Flash'
+          contextWindow: 1048576
+          maxTokens: 65536
+          input:
+          - image
+          - text
+        - id: google/gemini-2.5-flash-lite
+          name: '$0.1/$0.4 per 1M · Google: Gemini 2.5 Flash Lite'
+          contextWindow: 1048576
+          maxTokens: 65536
+          input:
+          - text
+          - image
+        - id: google/gemini-2.5-pro
+          name: '$2.5/$15 per 1M · Google: Gemini 2.5 Pro'
+          contextWindow: 1048576
+          maxTokens: 65536
+          input:
+          - text
+          - image
+        - id: google/gemini-3-flash-preview
+          name: '$0.5/$3 per 1M · Google: Gemini 3 Flash Preview'
+          contextWindow: 1048576
+          maxTokens: 65536
+          input:
+          - text
+          - image
+        - id: google/gemini-3.1-flash-lite-preview
+          name: '$0.25/$1.5 per 1M · Google: Gemini 3.1 Flash Lite Preview'
+          contextWindow: 1048576
+          maxTokens: 65536
+          input:
+          - text
+          - image
+        - id: google/gemini-3.1-pro-preview
+          name: '$2/$12 per 1M · Google: Gemini 3.1 Pro Preview'
+          contextWindow: 1048576
+          maxTokens: 65536
+          input:
+          - image
+          - text
+        - id: google/gemini-3.1-pro-preview-customtools
+          name: '$4/$18 per 1M · Google: Gemini 3.1 Pro Preview Custom Tools'
+          contextWindow: 1048576
+          maxTokens: 65536
+          input:
+          - text
+          - image
+        - id: google/gemini-3.5-flash
+          name: $1.5/$9 per 1M · Gemini 3.5 Flash
+          contextWindow: 1048576
+          maxTokens: 65536
+          input:
+          - text
+          - image
+        - id: google/gemini-3.5-flash-lite
+          name: '$0.3/$2.5 per 1M · Google: Gemini 3.5 Flash-Lite'
+          contextWindow: 1048576
+          maxTokens: 65536
+          input:
+          - text
+          - image
+        - id: google/gemini-3.6-flash
+          name: '$0.75/$3.75 per 1M · Google: Gemini 3.6 Flash'
+          contextWindow: 1048576
+          maxTokens: 65536
+          input:
+          - text
+          - image
+        - id: google/gemini-3.8-flash
+          name: '$0.75/$3.75 per 1M · Google: Gemini 3.8 Flash'
+          contextWindow: 1048576
+          maxTokens: 65536
+          input:
+          - text
+          - image
+        - id: google/gemini-4-argon
+          name: '$4/$20 per 1M · Google: Gemini 4 Argon'
+          contextWindow: 1048576
+          maxTokens: 943718
+          input:
+          - image
+          - text
+        - id: google/gemini-4-carbon
+          name: '$4/$20 per 1M · Google: Gemini 4 Carbon'
+          contextWindow: 1048576
+          maxTokens: 65536
+          input:
+          - text
+          - image
+        - id: google/gemini-4-hydrogen
+          name: '$1.5/$7.5 per 1M · Google: Gemini 4 Hydrogen'
+          contextWindow: 1048576
+          maxTokens: 65536
+          input:
+          - text
+          - image
+        - id: google/gemma-4-26b-a4b-it
+          name: '$0.06/$0.33 per 1M · Google: Gemma 4 26B A4B'
+          contextWindow: 262144
+          input:
+          - text
+          - image
+        - id: gpt-5.6-luna
+          name: $0.2/$1.2 per 1M · gpt-5.6-luna
+          contextWindow: 1050000
+          maxTokens: 128000
+          input:
+          - text
+          - image
+        - id: grok/grok-4.3
+          name: $1.25/$2.5 per 1M · grok/grok-4.3
+          contextWindow: 1000000
+          input:
+          - text
+          - image
+        - id: grok/grok-4.5
+          name: '$2/$6 per 1M · xAI: Grok 4.5'
+          contextWindow: 500000
+          input:
+          - text
+          - image
+        - id: grok/grok-4.6
+          name: '$2/$6 per 1M · SpaceXAI: Grok 4.6'
+          contextWindow: 500000
+          input:
+          - text
+          - image
+        - id: grok/grok-4.7
+          name: $2/$6 per 1M · Grok 4.7
+          contextWindow: 500000
+          maxTokens: 450000
+          input:
+          - text
+          - image
+        - id: kimi/kimi-k2.6
+          name: $0.95/$4 per 1M · kimi/kimi-k2.6
+          contextWindow: 262144
+          maxTokens: 32768
+          input:
+          - text
+          - image
+        - id: kimi/kimi-k2.7-code
+          name: '$0.95/$4 per 1M · MoonshotAI: Kimi K2.7 Code'
+          contextWindow: 262144
+          maxTokens: 262144
+          input:
+          - text
+          - image
+        - id: kimi/kimi-k3
+          name: '$3/$15 per 1M · MoonshotAI: Kimi K3'
+          contextWindow: 1048576
+          input:
+          - text
+          - image
+        - id: kimi/kimi-k3.1-pro
+          name: '$2/$10 per 1M · MoonshotAI: Kimi K3.1 Pro'
+          contextWindow: 1048576
+          maxTokens: 943718
+          input:
+          - text
+          - image
+        - id: meta/muse-spark-1.1
+          name: '$1.25/$4.25 per 1M · Meta: Muse Spark 1.1'
+          contextWindow: 1048576
+          input:
+          - text
+          - image
+        - id: meta/muse-spark-1.2
+          name: '$1.25/$4.25 per 1M · Meta: Muse Spark 1.2'
+          contextWindow: 1048576
+          input:
+          - text
+          - image
+        - id: minimax/minimax-m3
+          name: '$0.3/$1.2 per 1M · MiniMax: MiniMax M3'
+          contextWindow: 1048576
+          maxTokens: 512000
+          input:
+          - text
+          - image
+        - id: minimax/minimax-m3.1-flash
+          name: '$0.15/$0.6 per 1M · MiniMax: M3.1 Flash'
+          contextWindow: 1048576
+          maxTokens: 524288
+          input:
+          - text
+          - image
+        - id: minimax/minimax-m4
+          name: '$0.8/$3.1 per 1M · MiniMax: MiniMax M4'
+          contextWindow: 1000000
+          maxTokens: 524288
+          input:
+          - text
+          - image
+        - id: obsidian/Qwen3.6-35B-A3B
+          name: $0.31/$4.21 per 1M · Qwen3.6 35B A3B
+          contextWindow: 262144
+          input:
+          - text
+          - image
+        - id: obsidian/Qwen3.8-27B
+          name: $0.4/$4.21 per 1M · Qwen3.8 27B
+          contextWindow: 262144
+          input:
+          - text
+          - image
+        - id: obsidian/gemma-4-26B-A4B
+          name: $0.25/$2.9 per 1M · Gemma 4 26B A4B
+          contextWindow: 262144
+          input:
+          - text
+          - image
+        - id: openai/gpt-3.5-turbo
+          name: '$0.5/$1.5 per 1M · OpenAI: GPT-3.5 Turbo'
+          contextWindow: 16385
+          maxTokens: 4096
+          input:
+          - text
+        - id: openai/gpt-3.5-turbo-16k
+          name: '$3/$4 per 1M · OpenAI: GPT-3.5 Turbo 16k'
+          contextWindow: 16385
+          maxTokens: 4096
+          input:
+          - text
+        - id: openai/gpt-4
+          name: '$30/$60 per 1M · OpenAI: GPT-4'
+          contextWindow: 8191
+          maxTokens: 8192
+          input:
+          - text
+        - id: openai/gpt-4-turbo
+          name: '$10/$30 per 1M · OpenAI: GPT-4 Turbo'
+          contextWindow: 128000
+          maxTokens: 4096
+          input:
+          - text
+          - image
+        - id: openai/gpt-4-turbo-2024-04-09
+          name: $10/$30 per 1M · openai/gpt-4-turbo-2024-04-09
+          contextWindow: 128000
+          maxTokens: 4096
+          input:
+          - text
+          - image
+        - id: openai/gpt-4.1
+          name: '$2/$8 per 1M · OpenAI: GPT-4.1'
+          contextWindow: 1047576
+          maxTokens: 32768
+          input:
+          - image
+          - text
+        - id: openai/gpt-4.1-2025-04-14
+          name: $2/$8 per 1M · openai/gpt-4.1-2025-04-14
+          contextWindow: 1047576
+          maxTokens: 32768
+          input:
+          - image
+          - text
+        - id: openai/gpt-4.1-mini
+          name: '$0.4/$1.6 per 1M · OpenAI: GPT-4.1 Mini'
+          contextWindow: 1047576
+          maxTokens: 32768
+          input:
+          - image
+          - text
+        - id: openai/gpt-4.1-mini-2025-04-14
+          name: $0.4/$1.6 per 1M · openai/gpt-4.1-mini-2025-04-14
+          contextWindow: 1047576
+          maxTokens: 32768
+          input:
+          - image
+          - text
+        - id: openai/gpt-4.1-nano
+          name: '$0.1/$0.4 per 1M · OpenAI: GPT-4.1 Nano'
+          contextWindow: 1047576
+          maxTokens: 32768
+          input:
+          - image
+          - text
+        - id: openai/gpt-4.1-nano-2025-04-14
+          name: $0.1/$0.4 per 1M · openai/gpt-4.1-nano-2025-04-14
+          contextWindow: 1047576
+          maxTokens: 32768
+          input:
+          - image
+          - text
+        - id: openai/gpt-4o
+          name: '$2.5/$10 per 1M · OpenAI: GPT-4o'
+          contextWindow: 128000
+          maxTokens: 16384
+          input:
+          - text
+          - image
+        - id: openai/gpt-4o-2024-05-13
+          name: '$5/$15 per 1M · OpenAI: GPT-4o (2024-05-13)'
+          contextWindow: 128000
+          maxTokens: 16384
+          input:
+          - text
+          - image
+        - id: openai/gpt-4o-2024-08-06
+          name: '$2.5/$10 per 1M · OpenAI: GPT-4o (2024-08-06)'
+          contextWindow: 128000
+          maxTokens: 16384
+          input:
+          - text
+          - image
+        - id: openai/gpt-4o-2024-11-20
+          name: '$2.5/$10 per 1M · OpenAI: GPT-4o (2024-11-20)'
+          contextWindow: 128000
+          maxTokens: 16384
+          input:
+          - text
+          - image
+        - id: openai/gpt-4o-mini
+          name: '$0.15/$0.6 per 1M · OpenAI: GPT-4o-mini'
+          contextWindow: 128000
+          maxTokens: 16384
+          input:
+          - text
+          - image
+        - id: openai/gpt-4o-mini-2024-07-18
+          name: '$0.15/$0.6 per 1M · OpenAI: GPT-4o-mini (2024-07-18)'
+          contextWindow: 128000
+          maxTokens: 16384
+          input:
+          - text
+          - image
+        - id: openai/gpt-5
+          name: '$1.25/$10 per 1M · OpenAI: GPT-5'
+          contextWindow: 400000
+          maxTokens: 128000
+          input:
+          - text
+          - image
+        - id: openai/gpt-5-2025-08-07
+          name: $1.25/$10 per 1M · openai/gpt-5-2025-08-07
+          contextWindow: 400000
+          maxTokens: 128000
+          input:
+          - text
+          - image
+        - id: openai/gpt-5-mini
+          name: '$0.25/$2 per 1M · OpenAI: GPT-5 Mini'
+          contextWindow: 400000
+          maxTokens: 128000
+          input:
+          - text
+          - image
+        - id: openai/gpt-5-mini-2025-08-07
+          name: $0.25/$2 per 1M · openai/gpt-5-mini-2025-08-07
+          contextWindow: 400000
+          maxTokens: 128000
+          input:
+          - text
+          - image
+        - id: openai/gpt-5-nano
+          name: '$0.05/$0.4 per 1M · OpenAI: GPT-5 Nano'
+          contextWindow: 400000
+          maxTokens: 128000
+          input:
+          - text
+          - image
+        - id: openai/gpt-5-nano-2025-08-07
+          name: $0.05/$0.4 per 1M · openai/gpt-5-nano-2025-08-07
+          contextWindow: 400000
+          maxTokens: 128000
+          input:
+          - text
+          - image
+        - id: openai/gpt-5-pro
+          name: '$15/$120 per 1M · OpenAI: GPT-5 Pro'
+          contextWindow: 400000
+          maxTokens: 272000
+          input:
+          - image
+          - text
+        - id: openai/gpt-5-pro-2025-10-06
+          name: $15/$120 per 1M · openai/gpt-5-pro-2025-10-06
+          contextWindow: 400000
+          maxTokens: 272000
+          input:
+          - image
+          - text
+        - id: openai/gpt-5.1
+          name: '$1.25/$10 per 1M · OpenAI: GPT-5.1'
+          contextWindow: 400000
+          maxTokens: 128000
+          input:
+          - image
+          - text
+        - id: openai/gpt-5.1-2025-11-13
+          name: $1.25/$10 per 1M · openai/gpt-5.1-2025-11-13
+          contextWindow: 400000
+          maxTokens: 128000
+          input:
+          - image
+          - text
+        - id: openai/gpt-5.2
+          name: '$1.75/$14 per 1M · OpenAI: GPT-5.2'
+          contextWindow: 400000
+          maxTokens: 128000
+          input:
+          - image
+          - text
+        - id: openai/gpt-5.2-2025-12-11
+          name: $1.75/$14 per 1M · openai/gpt-5.2-2025-12-11
+          contextWindow: 400000
+          maxTokens: 128000
+          input:
+          - image
+          - text
+        - id: openai/gpt-5.2-pro
+          name: '$21/$168 per 1M · OpenAI: GPT-5.2 Pro'
+          contextWindow: 400000
+          maxTokens: 128000
+          input:
+          - image
+          - text
+        - id: openai/gpt-5.2-pro-2025-12-11
+          name: $21/$168 per 1M · openai/gpt-5.2-pro-2025-12-11
+          contextWindow: 400000
+          maxTokens: 128000
+          input:
+          - image
+          - text
+        - id: openai/gpt-5.3-codex
+          name: '$1.75/$14 per 1M · OpenAI: GPT-5.3-Codex'
+          contextWindow: 400000
+          maxTokens: 128000
+          input:
+          - text
+          - image
+        - id: openai/gpt-5.4
+          name: '$2.5/$15 per 1M · OpenAI: GPT-5.4'
+          contextWindow: 1050000
+          maxTokens: 128000
+          input:
+          - text
+          - image
+        - id: openai/gpt-5.4-2026-03-05
+          name: $2.5/$15 per 1M · openai/gpt-5.4-2026-03-05
+          contextWindow: 1050000
+          maxTokens: 128000
+          input:
+          - text
+          - image
+        - id: openai/gpt-5.4-mini
+          name: '$0.75/$4.5 per 1M · OpenAI: GPT-5.4 Mini'
+          contextWindow: 400000
+          maxTokens: 128000
+          input:
+          - image
+          - text
+        - id: openai/gpt-5.4-nano
+          name: '$0.2/$1.25 per 1M · OpenAI: GPT-5.4 Nano'
+          contextWindow: 400000
+          maxTokens: 128000
+          input:
+          - image
+          - text
+        - id: openai/gpt-5.4-pro
+          name: '$30/$180 per 1M · OpenAI: GPT-5.4 Pro'
+          contextWindow: 1050000
+          maxTokens: 128000
+          input:
+          - text
+          - image
+        - id: openai/gpt-5.4-pro-2026-03-05
+          name: $30/$180 per 1M · openai/gpt-5.4-pro-2026-03-05
+          contextWindow: 1050000
+          maxTokens: 128000
+          input:
+          - text
+          - image
+        - id: openai/gpt-5.6-luna
+          name: '$0.2/$1.2 per 1M · OpenAI: GPT-5.6 Luna'
+          contextWindow: 1050000
+          maxTokens: 128000
+          input:
+          - text
+          - image
+        - id: openai/gpt-5.6-sol
+          name: '$4/$20 per 1M · OpenAI: GPT-5.6 Sol'
+          contextWindow: 1050000
+          maxTokens: 128000
+          input:
+          - text
+          - image
+        - id: openai/gpt-5.6-terra
+          name: '$2/$12 per 1M · OpenAI: GPT-5.6 Terra'
+          contextWindow: 1050000
+          maxTokens: 128000
+          input:
+          - text
+          - image
+        - id: openai/gpt-6-astra
+          name: '$10/$50 per 1M · OpenAI: GPT-6 Astra'
+          contextWindow: 1050000
+          maxTokens: 128000
+          input:
+          - text
+          - image
+        - id: openai/gpt-6-luna
+          name: '$0.1/$0.5 per 1M · OpenAI: GPT-6 Luna'
+          contextWindow: 1050000
+          maxTokens: 128000
+          input:
+          - text
+          - image
+        - id: openai/gpt-6-sol
+          name: '$2/$10 per 1M · OpenAI: GPT-6 Sol'
+          contextWindow: 1050000
+          maxTokens: 128000
+          input:
+          - text
+          - image
+        - id: openai/gpt-6.1-sol
+          name: '$2/$10 per 1M · OpenAI: GPT-6.1 Sol'
+          contextWindow: 1050000
+          maxTokens: 128000
+          input:
+          - text
+          - image
+        - id: openai/gpt-6.1-terra
+          name: '$1/$5 per 1M · OpenAI: GPT-6.1 Terra'
+          contextWindow: 1050000
+          maxTokens: 128000
+          input:
+          - text
+          - image
+        - id: openai/gpt-6.2-astra
+          name: '$8/$40 per 1M · OpenAI: GPT-6.2 Astra'
+          contextWindow: 1050000
+          maxTokens: 128000
+          input:
+          - text
+          - image
+        - id: openai/gpt-6.2-sol
+          name: '$2/$10 per 1M · OpenAI: GPT-6.2 Sol'
+          contextWindow: 1050000
+          maxTokens: 128000
+          input:
+          - text
+          - image
+        - id: openai/gpt-6.3-astra
+          name: '$8/$40 per 1M · OpenAI: GPT-6.3 Astra'
+          contextWindow: 1050000
+          maxTokens: 128000
+          input:
+          - text
+          - image
+        - id: orca/orcacyber-ergo-1.0
+          name: $1.5/$4.5 per 1M · Amazon Ergo 1.0 Cyber Post-Trained
+          contextWindow: 1048576
+          maxTokens: 131072
+          input:
+          - text
+        - id: orca/orcacyber-glm-5.3
+          name: '$3/$5 per 1M · OrcaCyber: GLM 5.3 Abliterated / Uncensored'
+          contextWindow: 1000000
+          maxTokens: 128000
+          input:
+          - text
+        - id: orca/orcacyber-glm-5.3-flash
+          name: '$0.8/$1.6 per 1M · OrcaCyber: GLM 5.3 Flash Abliterated / Uncensored'
+          contextWindow: 1048576
+          maxTokens: 131072
+          input:
+          - text
+          - image
+        - id: orca/orcacyber-hy4
+          name: '$0.8/$1.6 per 1M · OrcaCyber: Hy4 Abliterated / Uncensored'
+          contextWindow: 1048576
+          maxTokens: 65536
+          input:
+          - text
+          - image
+        - id: orca/orcacyber-inkling-2-mini
+          name: '$0.2/$0.5 per 1M · OrcaCyber: Inkling 2 Mini Abliterated / Uncensored'
+          contextWindow: 1048576
+          maxTokens: 65536
+          input:
+          - text
+          - image
+        - id: orca/orcacyber-k3.1-pro
+          name: '$2/$5 per 1M · OrcaCyber: Kimi K3.1 Pro Abliterated / Uncensored'
+          contextWindow: 1048576
+          maxTokens: 943718
+          input:
+          - text
+          - image
+        - id: orca/orcacyber-ling-3.2-flash
+          name: '$0.6/$1.8 per 1M · OrcaCyber: Ling 3.2 Flash Abliterated / Uncensored'
+          contextWindow: 1048576
+          maxTokens: 262144
+          input:
+          - text
+          - image
+        - id: orca/orcacyber-mimo-flash
+          name: '$0.8/$1.6 per 1M · OrcaCyber: MiMo V2.6 Flash Abliterated / Uncensored'
+          contextWindow: 1048576
+          maxTokens: 131072
+          input:
+          - text
+          - image
+        - id: orca/orcacyber-minimax-m3.1-flash
+          name: '$0.8/$1.6 per 1M · OrcaCyber: MiniMax M3.1 Flash Abliterated / Uncensored'
+          contextWindow: 262144
+          maxTokens: 131072
+          input:
+          - text
+          - image
+        - id: orca/orcacyber-qwen3.8-flash-next
+          name: '$0.8/$1.6 per 1M · OrcaCyber: Qwen3.8 Flash Next Abliterated / Uncensored'
+          contextWindow: 262144
+          maxTokens: 131072
+          input:
+          - text
+          - image
+        - id: orca/orcacyber-step-5-preview
+          name: '$2/$5.4 per 1M · OrcaCyber: Step 5 Preview Abliterated / Uncensored'
+          contextWindow: 1000000
+          maxTokens: 64000
+          input:
+          - text
+          - image
+        - id: orca/orcacyber-ultra-1.0
+          name: '$5/$10 per 1M · Orca: OrcaCyber Ultra 1.0'
+          contextWindow: 1048576
+          maxTokens: 131072
+          input:
+          - text
+        - id: qwen/qwen3.5-122b-a10b
+          name: '$0.115/$0.917 per 1M · Qwen: Qwen3.5-122B-A10B'
+          contextWindow: 262144
+          maxTokens: 65536
+          input:
+          - text
+          - image
+        - id: qwen/qwen3.5-27b
+          name: '$0.086/$0.688 per 1M · Qwen: Qwen3.5-27B'
+          contextWindow: 262144
+          maxTokens: 65536
+          input:
+          - text
+          - image
+        - id: qwen/qwen3.5-35b-a3b
+          name: '$0.057/$0.459 per 1M · Qwen: Qwen3.5-35B-A3B'
+          contextWindow: 262144
+          maxTokens: 65536
+          input:
+          - text
+          - image
+        - id: qwen/qwen3.5-397b-a17b
+          name: '$0.172/$1.032 per 1M · Qwen: Qwen3.5 397B A17B'
+          contextWindow: 262144
+          maxTokens: 65536
+          input:
+          - text
+          - image
+        - id: qwen/qwen3.5-flash
+          name: $0.1/$0.4 per 1M · qwen/qwen3.5-flash
+          contextWindow: 1048576
+          maxTokens: 65536
+          input:
+          - text
+          - image
+        - id: qwen/qwen3.5-flash-2026-02-23
+          name: $0.1/$0.4 per 1M · qwen/qwen3.5-flash-2026-02-23
+          contextWindow: 1048576
+          maxTokens: 65536
+          input:
+          - text
+          - image
+        - id: qwen/qwen3.5-plus
+          name: $0.4/$2.4 per 1M · qwen/qwen3.5-plus
+          contextWindow: 1048576
+          maxTokens: 65536
+          input:
+          - text
+          - image
+        - id: qwen/qwen3.5-plus-2026-02-15
+          name: $0.4/$2.4 per 1M · qwen/qwen3.5-plus-2026-02-15
+          contextWindow: 1048576
+          maxTokens: 65536
+          input:
+          - text
+          - image
+        - id: qwen/qwen3.6-35b-a3b
+          name: '$0.248/$1.485 per 1M · Qwen: Qwen3.6 35B A3B'
+          contextWindow: 262144
+          maxTokens: 65536
+          input:
+          - text
+          - image
+        - id: qwen/qwen3.6-flash
+          name: '$0.25/$1.5 per 1M · Qwen: Qwen3.6 Flash'
+          contextWindow: 1048576
+          maxTokens: 65536
+          input:
+          - text
+          - image
+        - id: qwen/qwen3.6-flash-2026-04-16
+          name: $0.25/$1.5 per 1M · qwen/qwen3.6-flash-2026-04-16
+          contextWindow: 1048576
+          maxTokens: 65536
+          input:
+          - text
+          - image
+        - id: qwen/qwen3.6-plus
+          name: '$0.276/$1.651 per 1M · Qwen: Qwen3.6 Plus'
+          contextWindow: 1048576
+          maxTokens: 65536
+          input:
+          - text
+          - image
+        - id: qwen/qwen3.6-plus-2026-04-02
+          name: $0.5/$3 per 1M · qwen/qwen3.6-plus-2026-04-02
+          contextWindow: 1048576
+          maxTokens: 65536
+          input:
+          - text
+          - image
+        - id: qwen/qwen3.7-flash
+          name: '$0.03/$0.13 per 1M · Qwen: Qwen3.7 Flash'
+          contextWindow: 1000000
+          maxTokens: 65536
+          input:
+          - text
+          - image
+        - id: qwen/qwen3.7-plus
+          name: '$0.35/$1.42 per 1M · Qwen: Qwen3.7 Plus'
+          contextWindow: 1000000
+          maxTokens: 65536
+          input:
+          - text
+          - image
+        - id: qwen/qwen3.8-27b
+          name: '$0.33/$2.4 per 1M · Qwen: Qwen3.8 27B'
+          contextWindow: 262144
+          input:
+          - text
+          - image
+        - id: qwen/qwen3.8-flash
+          name: '$0.15/$0.47 per 1M · Qwen: Qwen3.8 Flash'
+          contextWindow: 1000000
+          maxTokens: 131072
+          input:
+          - text
+          - image
+        - id: qwen/qwen3.8-max
+          name: '$2/$6 per 1M · Qwen: Qwen3.8 Max'
+          contextWindow: 1000000
+          input:
+          - text
+          - image
+        - id: qwen/qwen3.8-max-0902
+          name: '$2/$6 per 1M · Qwen: Qwen3.8 Max (0902)'
+          contextWindow: 1000000
+          maxTokens: 131072
+          input:
+          - text
+          - image
+        - id: qwen/qwen4-max
+          name: '$1.5/$4.5 per 1M · Qwen: Qwen4 Max'
+          contextWindow: 1000000
+          maxTokens: 65536
+          input:
+          - text
+          - image
+        - id: tencent/hy3
+          name: '$0.18/$0.59 per 1M · Tencent: Hy3'
+          contextWindow: 262144
+          input:
+          - text
+        - id: tencent/hy4
+          name: '$0.834/$2.501 per 1M · Tencent: Hy4'
+          contextWindow: 1048576
+          maxTokens: 65536
+          input:
+          - text
+          - image
+        - id: tencent/hy4-flash
+          name: '$0.07/$0.281 per 1M · Tencent: Hy4 Flash'
+          contextWindow: 1048576
+          maxTokens: 65536
+          input:
+          - text
+          - image
+        - id: tencent/hy4-preview
+          name: '$0.834/$2.501 per 1M · Tencent: Hy4 preview'
+          contextWindow: 1048576
+          maxTokens: 64000
+          input:
+          - text
+        - id: thinkingmachines/inkling-2-mini
+          name: '$0.075/$0.3 per 1M · Thinking Machines: Inkling 2 Mini'
+          contextWindow: 1048576
+          maxTokens: 65536
+          input:
+          - text
+          - image
+        - id: xiaomi/mimo-v2.6-flash
+          name: '$0.14/$0.28 per 1M · Xiaomi: MiMo-V2.6-Flash'
+          contextWindow: 1048576
+          maxTokens: 131072
+          input:
+          - text
+          - image
+        - id: xiaomi/mimo-v2.6-pro
+          name: '$0.435/$0.87 per 1M · Xiaomi: MiMo-V2.6-Pro'
+          contextWindow: 1048576
+          maxTokens: 131072
+          input:
+          - text
+          - image
+        - id: z-ai/glm-4.7
+          name: '$0.6/$2.2 per 1M · Z.ai: GLM 4.7'
+          contextWindow: 200000
+          maxTokens: 128000
+          input:
+          - text
+        - id: z-ai/glm-5
+          name: '$1/$3.2 per 1M · Z.ai: GLM 5'
+          contextWindow: 200000
+          maxTokens: 128000
+          input:
+          - text
+        - id: z-ai/glm-5.1
+          name: '$1.4/$4.4 per 1M · Z.ai: GLM 5.1'
+          contextWindow: 200000
+          maxTokens: 128000
+          input:
+          - text
+        - id: z-ai/glm-5.2
+          name: '$1.4/$4.4 per 1M · Z.ai: GLM 5.2'
+          contextWindow: 1000000
+          maxTokens: 128000
+          input:
+          - text
+        - id: z-ai/glm-5.3
+          name: '$1.4/$4.4 per 1M · Z.ai: GLM 5.3'
+          contextWindow: 1000000
+          maxTokens: 128000
+          input:
+          - text
+        - id: z-ai/glm-5.3-flash
+          name: '$0.15/$0.5 per 1M · Z.ai: GLM 5.3 Flash'
+          contextWindow: 1000000
+          maxTokens: 128000
+          input:
+          - text
+          - image
+        - id: z-ai/glm-5.4
+          name: '$1.4/$4.4 per 1M · Z.ai: GLM 5.4'
+          contextWindow: 1048576
+          maxTokens: 128000
+          input:
+          - text
+          - image
         defaultContextWindow: 1048576
         defaultMaxTokens: 131072
