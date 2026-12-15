@@ -1,7 +1,7 @@
 - id: agent-default-model
   config:
     provider: orcarouter
-    model: deepseek/deepseek-v4.1-flash-1017
+    model: deepseek/deepseek-v4.1-flash-1214
     reasoningEffort: high
 - id: llm-pi-ai
   config:
@@ -15,6 +15,17 @@
           mode: normal
           maxRetries: 3
         models:
+        - id: deepseek/deepseek-v4.1-flash-1214
+          name: $0.15/$0.6 per 1M · DeepSeek V4.1 Flash 1214 (OrcaRouter ZDR)
+          contextWindow: 1048576
+          maxTokens: 384000
+          input:
+          - text
+          - image
+          reasoningEfforts:
+            low: low
+            high: high
+            max: max
         - id: deepseek/deepseek-v4.1-flash-1017
           name: $0.075/$0.3 per 1M · DeepSeek V4.1 Flash 1017 (OrcaRouter ZDR)
           contextWindow: 1048576
@@ -37,6 +48,17 @@
             low: low
             high: high
             max: max
+        - id: orca/orcacyber-flash-1214
+          name: $1.6/$3.2 per 1M · OrcaCyber DeepSeek V4.1 Flash 1214 Abliterated (ZDR)
+          contextWindow: 1048576
+          maxTokens: 393216
+          input:
+          - text
+          - image
+          reasoningEfforts:
+            low: low
+            high: high
+            max: max
         - id: orca/orcacyber-qwen4-35b-a3b
           name: $0.18/$1.08 per 1M · OrcaCyber Qwen4 35B A3B Abliterated (ZDR)
           contextWindow: 1048576
@@ -44,6 +66,7 @@
           input:
           - text
           - image
+          - video
           reasoningEfforts:
             low: low
             high: high
@@ -61,8 +84,18 @@
             max: max
         - id: orca/orcacyber-zero-1.0
           name: $3/$7.5 per 1M · OrcaCyber Zero 1.0 (ZDR)
-          contextWindow: 1048576
-          maxTokens: 131072
+          contextWindow: 1000000
+          maxTokens: 128000
+          input:
+          - text
+          reasoningEfforts:
+            low: low
+            high: high
+            max: max
+        - id: orca/orcacyber-zero-1.5
+          name: $3/$7.5 per 1M · OrcaCyber Zero 1.5 (ZDR)
+          contextWindow: 1000000
+          maxTokens: 128000
           input:
           - text
           reasoningEfforts:
