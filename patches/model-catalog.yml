@@ -1,13 +1,57 @@
 - id: agent-default-model
   config:
-    provider: orcarouter
-    model: deepseek/deepseek-v4.1-flash-1214
+    provider: opencode-go
+    model: deepseek-v4.1-flash
     reasoningEffort: high
 - id: llm-pi-ai
   config:
     providers:
+      opencode-go:
+        displayName: OpenCode Go (primary)
+        apiKeyEnv: OPENCODE_API_KEY
+        api: openai-completions
+        baseURL: https://opencode.ai/inference/go/openai/v1
+        compat:
+          thinkingFormat: deepseek
+        retryPolicy:
+          mode: normal
+          maxRetries: 3
+        models:
+        - id: deepseek-v4.1-flash
+          name: $0.15/$0.6 per 1M · DeepSeek V4.1 Flash 1214 (OpenCode Go)
+          contextWindow: 1000000
+          maxTokens: 384000
+          input:
+          - text
+          - image
+          reasoningEfforts:
+            low: low
+            high: high
+            max: max
+        - id: deepseek-v4.1-flash-fast
+          name: $0.3/$1.2 per 1M · DeepSeek V4.1 Flash 1214 Fast (OpenCode Go)
+          contextWindow: 1000000
+          maxTokens: 384000
+          input:
+          - text
+          - image
+          reasoningEfforts:
+            low: low
+            high: high
+            max: max
+        - id: deepseek-v4-pro
+          name: $0.66/$1.98 per 1M · DeepSeek V4 Pro (OpenCode Go)
+          contextWindow: 1000000
+          maxTokens: 384000
+          input:
+          - text
+          reasoningEfforts:
+            high: high
+            max: max
+        defaultContextWindow: 1000000
+        defaultMaxTokens: 384000
       orcarouter:
-        displayName: OrcaRouter (sole provider, ZDR)
+        displayName: OrcaRouter (ZDR abliterated RE & fallback)
         apiKeyEnv: ORCAROUTER_API_KEY
         api: openai-completions
         baseURL: https://api.orcarouter.ai/v1

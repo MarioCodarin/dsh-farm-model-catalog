@@ -1,6 +1,6 @@
 # dsh-farm-model-catalog
 
-OrcaRouter sole-provider catalog (stock primary and ZDR OrcaCyber routes) and default route.
+OpenCode Go primary catalog + OrcaRouter ZDR abliterated RE routes and default route.
 
 This configuration-only bundle owns one harness concern and can be added or removed without editing another plugin.
 
